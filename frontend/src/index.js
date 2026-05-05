@@ -4,7 +4,7 @@ import axios from 'axios';
 import './index.css';
 import App from './App';
 
-const apiBaseUrl = process.env.REACT_APP_API_URL || '';
+const apiBaseUrl = process.env.REACT_APP_API_URL || 'https://connex-joch.onrender.com';
 axios.defaults.baseURL = apiBaseUrl.replace(/\/$/, '');
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
