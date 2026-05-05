@@ -27,7 +27,9 @@ const io = socketIo(server, {
 
 // Middleware
 app.use(cors({
-  origin: "*",
+  origin: function (origin, callback) {
+    callback(null, true);
+  },
   methods: ["GET", "POST", "PUT", "DELETE"],
   credentials: true
 }));
